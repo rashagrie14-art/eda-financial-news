@@ -6,7 +6,7 @@ import os
 @pytest.fixture
 def data():
     # Update this path to where your dataset is stored
-    path = "raw_analyst_ratings.csv"
+    path = "data/raw_analyst_ratings.csv"
     if os.path.exists(path):
         return pd.read_csv(path)
     else:
